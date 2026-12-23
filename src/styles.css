@@ -92,3 +92,19 @@ blockquote { font-size: clamp(1.5rem, 2.8vw, 2.2rem); line-height: 1.35; min-hei
 figcaption { margin-top: .75rem; }
 .letter { padding-top: 5rem; }
 .letter p { white-space: pre-line; }
+
+/* Kidos: photos spread out on the red deck */
+.deck { color: #fff; padding-block: clamp(2rem, 4vw, 3.5rem) 4rem; background: var(--deck) repeating-linear-gradient(transparent 0 92px, #6f1d18 92px 95px); overflow: hidden; }
+.deck-head { display: grid; grid-template-columns: auto 1fr; gap: 1rem clamp(2rem, 6vw, 5rem); align-items: end; }
+.hint { margin-block: 1.5rem; font-weight: 700; }
+.hint.touch { display: none; }
+.table { position: relative; aspect-ratio: 1.02; }
+.print { position: absolute; width: 31%; padding: 10px 10px 12px; border: 0; background: #fff; box-shadow: 0 5px 16px rgb(50 5 0 / .45); transform: translate(var(--x), var(--y)) rotate(var(--r)); cursor: grab; touch-action: none; }
+.print:active { cursor: grabbing; }
+.print img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; pointer-events: none; }
+.viewer { border: 0; padding: 1rem; max-width: min(94vw, 900px); max-height: 96svh; background: #fff; color: var(--ink); }
+.viewer::backdrop { background: rgb(18 30 44 / .85); }
+.viewer img { max-height: 76svh; margin-inline: auto; }
+.viewer p { margin: 1rem auto 0; }
+.viewer-bar { display: flex; justify-content: space-between; gap: .5rem; margin-top: 1rem; }
+.stories { display: grid; gap: 3rem; padding-top: 5rem; }
