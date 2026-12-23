@@ -1,5 +1,7 @@
 // Every word on the site lives here. The stories are Mom's own answers,
 // with only small typing fixes. To add more, edit this file.
+import teacher from './assets/teacher.webp'
+import school from './assets/school.webp'
 import couch from './assets/couch.webp'
 import prom from './assets/prom.webp'
 import lodge from './assets/lodge.webp'
@@ -18,24 +20,21 @@ export const home = {
     'The picture of my husband, kids and I was taken on a random summer day. We had a neighbor take our picture. It was a good day because my son was home from college. We were happy to be together.',
 }
 
-export const dreams = {
-  downtown: {
-    button: 'Downtown Omaha',
-    text: [
-      'I grew up in Omaha. I especially love downtown Omaha. My grandma owned a small cafe downtown and we spent many hours there growing up. I wanted to be one of the people who worked downtown and came in for lunch in their fancy business dresses.',
-      'Today, I get to teach downtown. It is one of my many dreams that came true.',
-    ],
+export const downtown = {
+  then: {
+    button: 'Grandma’s cafe',
+    text: 'I grew up in Omaha. I especially love downtown Omaha. My grandma owned a small cafe downtown and we spent many hours there growing up. I wanted to be one of the people who worked downtown and came in for lunch in their fancy business dresses.',
   },
-  space: {
-    button: 'The space station',
-    text: [
-      'I also wanted to be a teacher on the space station.',
-      'I thought things would look much different than they do now.',
-    ],
+  now: {
+    button: 'My school',
+    text: 'Today, I get to teach downtown. It is one of my many dreams that came true.',
+    photo: school,
+    alt: 'The brick school in downtown Omaha where Meredith teaches, with a yellow school bus parked out front',
   },
 }
 
 export const teaching = {
+  photo: { src: teacher, alt: 'Meredith’s school portrait, smiling in front of a blue backdrop' },
   story: [
     'I have wanted to be a teacher for as long as I can remember.',
     'Even in elementary school, I can remember studying what my teachers were doing so that I could learn teacher tricks from them.',
