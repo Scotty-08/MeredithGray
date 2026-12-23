@@ -1,0 +1,36 @@
+/* Colours come from the family photos: the sky and red deck, Mom's teal
+   dress, and the magenta and marigold flowers Ted grows. */
+:root {
+  --ink: #12324a;
+  --teal: #0b6266;
+  --rose: #c81f63;
+  --marigold: #f7b52c;
+  --deck: #9c2f27;
+  --sky: #cfe6f7;
+  --display: 'Yeseva One', Georgia, serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--ink); background: #fff; font: 1.1875rem/1.6 'Atkinson Hyperlegible', system-ui, sans-serif; overflow-x: hidden; }
+img, svg { display: block; max-width: 100%; }
+h1, h2, p, ul, figure, blockquote { margin: 0; }
+h1, h2, .statement, .strength-list, blockquote { font-family: var(--display); font-weight: 400; }
+h1 { font-size: clamp(3.4rem, 9vw, 7rem); line-height: 1; }
+h2 { font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1.1; margin-bottom: 1.25rem; text-wrap: balance; }
+p { max-width: 62ch; }
+p + p { margin-top: 1rem; }
+.wrap { width: min(1180px, 100% - 3rem); margin-inline: auto; }
+.statement { font-size: clamp(1.7rem, 3.3vw, 2.7rem); line-height: 1.25; text-wrap: pretty; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--marigold); outline-offset: 3px; box-shadow: 0 0 0 3px var(--ink); }
+
+/* Buttons that do something */
+.switch button, .bed-bar button, .petal-table button, .viewer-bar button {
+  min-height: 48px; padding: .5rem 1.25rem; border: 2px solid currentColor; border-radius: 6px; background: transparent; font-weight: 700;
+}
+.switch button[aria-pressed='true'] { background: #fff; color: var(--teal); border-color: #fff; }
+
+.nav { position: sticky; top: 0; z-index: 20; display: flex; gap: clamp(1rem, 4vw, 2.5rem); justify-content: center; background: #fff; }
+.nav a { padding: .85rem .25rem .6rem; color: var(--ink); text-decoration: none; font-weight: 700; border-bottom: 4px solid transparent; }
+.nav a:hover { border-color: var(--sky); }
+.nav a.active { border-color: var(--rose); }
