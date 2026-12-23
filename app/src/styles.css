@@ -42,17 +42,20 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 .intro { display: grid; grid-template-columns: 1.5fr 1fr; gap: clamp(2rem, 6vw, 5rem); padding-block: clamp(4rem, 9vw, 7.5rem); }
 
-.dreams { background: var(--teal); color: #fff; padding-block: clamp(3.5rem, 8vw, 6.5rem); }
-.dreams-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.downtown { background: var(--teal); color: #fff; padding-block: clamp(3.5rem, 8vw, 6.5rem); }
+.downtown-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
 .window svg { width: 100%; height: auto; border: 14px solid #fff; }
 .sill { height: 20px; margin-inline: -14px; background: #e3eef0; }
-.space-view { clip-path: circle(0 at 50% 50%); transition: clip-path .9s cubic-bezier(.6, 0, .2, 1); }
-.space-view[data-on='true'] { clip-path: circle(75% at 50% 50%); }
+.school-view { clip-path: circle(0 at 50% 50%); transition: clip-path .9s cubic-bezier(.6, 0, .2, 1); }
+.school-view[data-on='true'] { clip-path: circle(75% at 50% 50%); }
+.panes { transition: opacity .4s; }
+.panes[data-on='false'] { opacity: 0; }
 .switch { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 1.5rem; }
-.dream-text { min-height: 15.5rem; }
+.downtown-text { min-height: 15.5rem; }
 
-.teaching { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(2rem, 6vw, 5rem); padding-block: clamp(4rem, 9vw, 7.5rem); align-items: center; }
-.chart { list-style: none; padding: 0; }
+.teaching { display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(2rem, 6vw, 5rem); padding-block: clamp(4rem, 9vw, 7.5rem); align-items: center; }
+.portrait { width: 100%; }
+.chart { list-style: none; padding: 0; margin-top: 2.25rem; }
 .chart li { padding-block: 1.2rem; border-top: 2px solid var(--sky); font-weight: 700; }
 .chart li:last-child { border-bottom: 2px solid var(--sky); }
 .stars { display: grid; grid-template-columns: repeat(10, minmax(0, 38px)); gap: 6px; margin-bottom: .75rem; }
@@ -110,11 +113,11 @@ figcaption { margin-top: .75rem; }
 .stories { display: grid; gap: 3rem; padding-top: 5rem; }
 
 @media (max-width: 759px) {
-  .intro, .dreams-grid, .teaching, .strength-grid, .garden-head, .oasis, .roses-grid, .prom, .deck-head { grid-template-columns: minmax(0, 1fr); }
+  .intro, .downtown-grid, .teaching, .strength-grid, .garden-head, .oasis, .roses-grid, .prom, .deck-head { grid-template-columns: minmax(0, 1fr); }
   .hero { min-height: min(calc(100svh - 58px), 190vw); }
   .hero h1 { padding-top: 2.25rem; }
   .hero img { object-position: 60% 100%; }
-  .dream-text { min-height: 0; }
+  .downtown-text { min-height: 0; }
   blockquote { min-height: 8.5em; align-content: start; }
   .siding { height: 50px; }
   .hint { display: none; }

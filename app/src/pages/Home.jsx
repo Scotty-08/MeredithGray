@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import family from '../assets/family.webp'
-import DreamWindow from '../components/DreamWindow.jsx'
+import DowntownWindow from '../components/DowntownWindow.jsx'
 import { home, strengths, teaching } from '../content.js'
 
 const Star = () => (
@@ -27,13 +27,13 @@ export default function Home() {
         </div>
       </section>
 
-      <DreamWindow />
+      <DowntownWindow />
 
       <section className="teaching wrap">
+        <img className="portrait" src={teaching.photo.src} alt={teaching.photo.alt} />
         <div>
           <h2>Always a teacher</h2>
           {teaching.story.map((t) => <p key={t}>{t}</p>)}
-        </div>
         <ul className="chart">
           {teaching.years.map((y) => (
             <li key={y.label}>
@@ -44,6 +44,7 @@ export default function Home() {
             </li>
           ))}
         </ul>
+        </div>
       </section>
 
       <section className="strengths">
