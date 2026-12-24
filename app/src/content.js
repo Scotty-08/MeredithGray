@@ -1,6 +1,7 @@
 // Every word on the site lives here. The stories are Mom's own answers,
 // with only small typing fixes. To add more, edit this file.
 import teacher from './assets/teacher.webp'
+import paxton from './assets/paxton.webp'
 import school from './assets/school.webp'
 import couch from './assets/couch.webp'
 import prom from './assets/prom.webp'
@@ -22,8 +23,11 @@ export const home = {
 
 export const downtown = {
   then: {
-    button: 'Grandma’s cafe',
+    button: 'Eileen’s Cafe',
     text: 'I grew up in Omaha. I especially love downtown Omaha. My grandma owned a small cafe downtown and we spent many hours there growing up. I wanted to be one of the people who worked downtown and came in for lunch in their fancy business dresses.',
+    photo: paxton,
+    alt: 'The front doors and marquee of the Paxton building in downtown Omaha today',
+    caption: 'The Paxton building today, where Eileen’s Cafe used to be.',
   },
   now: {
     button: 'My school',
@@ -39,6 +43,9 @@ export const teaching = {
     'I have wanted to be a teacher for as long as I can remember.',
     'Even in elementary school, I can remember studying what my teachers were doing so that I could learn teacher tricks from them.',
   ],
+  wish: 'Before each student leaves I want them to know that they are capable, valuable and loved.',
+  belief:
+    'When you give people a belief in themselves and in others and add to that skills to deal with challenges, big changes occur. The change occurs little by little but continues for years. Over time, great growth and success occurs.',
   years: [
     { stars: 20, label: '2nd grade, 20 years' },
     { stars: 1, label: '6th grade, one year when there was a shortage' },
@@ -66,11 +73,28 @@ export const hubby = {
     'The picture of us dressed up was taken on our way to a special needs prom that my husband and I were part of helping at.',
     'We were founding members of a special needs optimist club. One of the club’s major events was a prom.',
   ],
-  // Fill in `caption` and it appears under the photo.
+  meeting: [
+    'We met on a blind date at Anthony’s. My aunt and uncle thought he was younger and I was older than we actually were. Thank goodness for that because they were right about one thing, we were made for each other.',
+    'We danced the night away. The band had a hula hoop contest that I won. The prize was getting up on the stage and singing Wild Thing with the band while playing the tambourine. It was a great night.',
+    'A few days later Ted invited me to an Amy Grant, Michael W. Smith and CeCe Winans Christmas concert. That was a treat.',
+  ],
+  falling: [
+    'The Sunday after we met we walked around Fontenelle Forest and talked for hours. That’s when I knew I was starting to fall for him.',
+    'When we dated we frequently went on long walks. As we continued to get to know each other, we had so many of the same unique life goals and a positive way of looking at people.',
+  ],
+  proposal: [
+    'Just 5 months after we met, Ted proposed. On Easter afternoon, he took me to Big Lake Park for an egg hunt. He was clearly nervous. His nervousness increased when some children went to play on the playground.',
+    'He proposed to me in the park and I was absolutely ecstatic.',
+  ],
+  wedding: [
+    'Four months later we were married at the church where generations of my family had been married. My favorite part of the day was a carriage ride Ted surprised me with that day.',
+    'It was raining all day that day. The rain broke just long enough to go from the church to the reception site. It was my favorite time of the day because we were alone for that brief moment in time.',
+    'I loved all of our friends and family who were there. That moment alone was something special.',
+  ],
   photos: {
-    prom: { src: prom, alt: 'Meredith and Ted hugging on the red deck, dressed up, with a corsage on her wrist' },
-    couch: { src: couch, alt: 'Meredith asleep on Ted’s shoulder on the couch', caption: '' },
-    lodge: { src: lodge, alt: 'Meredith and Ted laughing together in front of a lodge', caption: '' },
+    prom: { src: prom, alt: 'Meredith and Ted hugging on the red deck, dressed up, with a corsage on her wrist', caption: 'Privileged to be Part of Communities' },
+    couch: { src: couch, alt: 'Meredith asleep on Ted’s shoulder on the couch', caption: 'Together Through All of Life’s Challenges' },
+    lodge: { src: lodge, alt: 'Meredith and Ted laughing together in front of a lodge', caption: 'Revisiting our Honeymoon Spot 25 Years Later' },
   },
   letter: '', // Mom's letter to Ted. The section shows up once this has words in it.
 }
