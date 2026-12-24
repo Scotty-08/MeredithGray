@@ -34,7 +34,7 @@ export default function Home() {
         <div>
           <h2>Always a teacher</h2>
           {teaching.story.map((t) => <p key={t}>{t}</p>)}
-        <ul className="chart">
+          <ul className="chart">
           {teaching.years.map((y) => (
             <li key={y.label}>
               {y.stars > 0 && (
@@ -45,6 +45,11 @@ export default function Home() {
           ))}
         </ul>
         </div>
+      </section>
+
+      <section className="wish wrap">
+        <p className="statement">{teaching.wish}</p>
+        <p>{teaching.belief}</p>
       </section>
 
       <section className="strengths">
